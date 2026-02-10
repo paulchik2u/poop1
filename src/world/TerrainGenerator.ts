@@ -202,7 +202,8 @@ export const BLOCKS = {
   CRYSTAL: 200,    // Custom crystal block
   EMERALD_CRYSTAL: 201,
   RUBY_CRYSTAL: 202,
-  SAPPHIRE_CRYSTAL: 203
+  SAPPHIRE_CRYSTAL: 203,
+  DIAMOND_ORE: 56
 };
 
 /**
@@ -540,6 +541,3 @@ export class TerrainGenerator {
   }
 }
 
-// Diamond ore constant (was missing)
-const BLOCKS_DIAMOND_ORE = 56;
-export { BLOCKS_DIAMOND_ORE as BLOCKS };
